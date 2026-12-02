@@ -17,7 +17,9 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install --upgrade pip
       - run: pip install -r requirements-dev.txt
-      - run: pytest -q
+      # Running pytest through the interpreter keeps the repository root on
+      # Python's import path, so the local `src` package is importable.
+      - run: python -m pytest -q
       - run: python -m src.pipeline --input data/thesis_sample_input.csv --output-dir /tmp/candidates
       - run: python -m src.merge /tmp/candidates/title_candidates.csv /tmp/candidates/url_candidates.csv /tmp/merged_candidates.csv
       - run: python -m src.evaluate --gold data/thesis_gold_v0.csv --pred /tmp/merged_candidates.csv --out /tmp/merge_evaluation.csv
