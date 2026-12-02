@@ -1,0 +1,29 @@
+{
+  "dataset": "thesis_gold_v0",
+  "records": 100,
+  "matching": "strict normalized name matching; entity matching requires a matching version when gold contains one",
+  "url_only": {
+    "mention_precision": 0.4151,
+    "mention_recall": 0.3188,
+    "mention_f1": 0.3607,
+    "entity_precision": 0.0,
+    "entity_recall": 0.0,
+    "entity_f1": 0.0
+  },
+  "title_only": {
+    "mention_precision": 0.4239,
+    "mention_recall": 0.8298,
+    "mention_f1": 0.5612,
+    "entity_precision": 0.4615,
+    "entity_recall": 0.4615,
+    "entity_f1": 0.4615
+  },
+  "url_title_merge": {
+    "mention_precision": 0.4375,
+    "mention_recall": 0.913,
+    "mention_f1": 0.5915,
+    "entity_precision": 0.4615,
+    "entity_recall": 0.4615,
+    "entity_f1": 0.4615
+  }
+}

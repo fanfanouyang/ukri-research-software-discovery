@@ -1,0 +1,475 @@
+outcomeid,gold_name,gold_version,gold_all_names,gold_all_versions,gold_text
+546240fd5741f0.25538442,JEnsembl,version 1.76,JEnsembl | Ensembl Schema | Ensembl Genomes,version 1.76,"JEnsembl
+
+JEnsembl is an API (application programmable interface) which provides access to all versions of databases at Ensembl and EnsemblGenomes. It implements a varied selection of data access functions to demonstrate data retrieval from 'Core', 'Variation' and 'Compara' databases; mapping between CoordinateSystems and mapping transparently between database versions where there has been a change in schema requiring alternate data access methods. 27-08-2014 Release version 1.76. Updated to handle up to Ensembl Schema 76 (Ensembl Genomes 23). Handles changes to homology records in Compara databases.
+
+JEnsembl is an API (application programmable interface) which provides access to all versions of databases at Ensembl and EnsemblGenomes."
+58b5975842c200.21562794,Hapbin,,Hapbin,,"Hapbin
+
+hapbin is an ultra-efficient program for performing haplotype-based scans for positive selection in very large genomic datasets.
+
+The github page is getting approximately 40-50 unique visitors per month. Recent publications using this software include: Sams et al. Adaptively introgressed Neandertal haplotype at the OAS locus functionally impacts innate immune responses in humans. Genome Biol. 2016 Nov 29;17(1):246. Barber et al. Antimicrobial Functions of Lactoferrin Promote Genetic Conflicts in Ancient Primates and Modern Humans. PLoS Genet. 2016 May 20;12(5):e1006063."
+5458ea076d6998.97636467,resSpecies,,resSpecies,,"resSpecies
+
+Database and associated web interface to handle pedigree populations, genotypes and phenotypes for genetic linkage mapping and quantitative trait linkage mapping studies. System checks inheritance of markers and formats/reformats data in readiness for import into common analysis programs.
+
+Non computer-literate scientists can manipulate data - error free - within minutes rather than days"
+5c5d9c199771e0.36085487,AlphaPlantImpute,,AlphaPlantImpute,,"AlphaPlantImpute
+
+AlphaPlantImpute is a software package designed for phasing and imputing genotype data in plant breeding populations. AlphaPlantImpute can be implemented within and across bi-parental populations to phase and impute focal individuals genotyped at low-density to high-density.
+
+This package was found to be extremely useful by our project partner global breeder KWS Saat SE."
+58b954f3c1c519.68608578,Meta4,,Meta4,,"Meta4: a web application for sharing and annotating metagenomic gene predictions using web services
+
+Whole-genome shotgun metagenomics experiments produce DNA sequence data from entire ecosystems, and provide a huge amount of novel information. Gene discovery projects require up-to-date information about sequence homology and domain structure for millions of predicted proteins to be presented in a simple, easy-to-use system. There is a lack of simple, open, flexible tools that allow the rapid sharing of metagenomics datasets with collaborators in a format they can easily interrogate. We present Meta4, a flexible and extensible web application that can be used to share and annotate metagenomic gene predictions. Proteins and predicted domains are stored in a simple relational database, with a dynamic front-end which displays the results in an internet browser. Web services are used to provide up-to-date information about the proteins from homology searches against public databases. Information about Meta4 can be found on the project website1, code is available on Github2, a cloud image is available, and an example implementation can be seen at"
+5c753449ed36e8.38776824,obsERVer,,obsERVer,,"obsERVer
+
+Identification of novel ERV integration in WGS data
+
+No impact yet"
+58b6adb1cb9c62.17304832,AlphaPhase,,AlphaPhase | AlphSuite | AlphaImpute,,"AlphaPhase
+
+The use of phased sequencing data has been shown to significantly increase the accuracy of imputation. AlphaPhase has been used as part of an imputation pipeline. Existing programs for phasing, have generally scaled poorly to large datasets with long and expensive burden in the computational resources available. Additionally, the increasing production of large sequencing data bundles and its heterogeneity complicate the phasing process. The current version of AlhaPhase implements methods to determine phase using an extended Long Range Phasing and Haplotype Library Imputation.
+
+The AlphaPhase package is freely available in AlphSuite and includes supporting manual, and access to technical support with the aim of benefiting the academic research community in animal breeding. Since its recent publication in the AlphaSuite, AlphaPhase have been downloaded 5 times. The AlphaPhase program is closely related to AlphaImpute, and is playing a key role in the Innovate UK funded project in collaboration with PIC, Innovate UK, Aviangen Innovate UK and ICBF."
+56e02ec588f940.12858201,Graphia Professional,,Graphia Professional | BioLayout Express3D,,"Graphia Professional
+
+This is a network analysis tool designed for the analysis of biological data. It is a commercial product produced by Kajeka Ltd a company founded on the IP and know how behind BioLayout Express3D.
+
+This is the first product of Kajeka Ltd and sales of it will help support the company as it grows."
+5aa02b0b37bfd8.52784309,Transcriptome Annotation by Modular Algorithms (TAMA),Most recent update 17 December 2020,Transcriptome Annotation by Modular Algorithms (TAMA) | TAMA,Most recent update 17 December 2020,"Transcriptome Annotation by Modular Algorithms (TAMA)
+
+TAMA is a bioinformatics package intended to be used for constructing transcriptome/genome annotations. TAMA is ideal for working with Iso-Seq (long read RNA sequencing) data. However, due to its modular nature, it can be used for other data types as well. Most recent update 17 December 2020. See wiki for manual:
+
+TAMA is currently being used to develop high quality transcriptomes for chicken and other farmed animal species for which current genome annotation provide an incomplete picture of transcriptome complexity."
+5e567014e04e94.29059960,TAMA update,,TAMA update,,"TAMA update
+
+Transcriptome Annotation by Modular Algorithms (for isoseq data)
+
+Enabled improved annotation of the chicken and duck transcriptomes"
+67c9ba49f22b13.82024549,TESS stellar and planet distribution generator,,TESS stellar and planet distribution generator,,"TESS stellar and planet distribution generator
+
+SOftware that allows simulation of lightcurves for planets, eclipsing binaries and other astrophysical scenarios for testing, training ML models, and general use.
+
+Use in ongoing research."
+67cac005964a18.42314312,raccoon,,raccoon,,"raccoon: Radial velocities and Activity indicators from Cross-COrrelatiON with masks
+
+Author: M Lafarga. raccoon implements the cross-correlation function (CCF) method. It builds weighted binary masks from a stellar spectrum template, computes the CCF of stellar spectra with a mask, and derives radial velocities (RVs) and activity indicators from the CCF. raccoon is mainly implemented in Python 3; it also uses some Fortran subroutines that are called from Python. Bibcode: 2024ascl.soft05023L
+
+Described in: 2023A&A...670A.139R Used in: 2020A&A...636A..36L"
+67c9ba9e5b04d2.47401616,DEEP-LC,,DEEP-LC,,"DEEP-LC lightcurve classification tool
+
+Software tool to classify variability in astrophysical lightcurves
+
+-"
+67c9b98640a4b1.36634449,TESS,,TESS,,"TESS lightcurve viewer
+
+Webtool that allows easy viewing of TESS lightcurve data
+
+-"
+65e89b20adaad6.05760623,TESS Positional Probability Tool,,TESS Positional Probability Tool,,"TESS Positional Probability Tool
+
+Publicly released Python code for determining the true source of exoplanet transit-like events in TESS photometry.
+
+Use of the tool is ongoing and interest in utilising it and developing it further has been expressed by researchers at MIT and in Madrid."
+5c6b15d307c915.42777673,stk,,stk,,"stk
+
+A Python library for the automated design of molcules.
+
+Used in research for materials discovery."
+5e60fd6f0d5405.38109195,MiRo-b animal-like robot,2nd Generation,MiRo-b animal-like robot,2nd Generation,"MiRo-b animal-like robot
+
+2nd Generation brain-based robot for research, education and healthcare, created by spin-out Consequential Robotics
+
+All units sold. Significant international press and media attention. Included in the UK Innovation is Great campaign."
+5e60f487768373.99133734,MiRo-e animal-like robot,3rd generation,MiRo-e animal-like robot,3rd generation,"MiRo-e animal-like robot
+
+3rd generation biomimetic robot with brain-based control system
+
+Product created by spin-out company Consequential Robotics"
+56af3e472af8c8.61340691,,,,,"Band model simulation
+
+A Monte Carlo simulation version of the Band collision risk model produced to include uncertainty and variability.
+
+Key impacts: • Standardisation of the methodology and automation of the calculation process reduces the processing and analysis cost of running an collision risk calculation by approx. 90%, from an estimated £336k for a single wind farm development to approx. £36k, according to Marcus Cross of Scottish Renewable Power, plus increases regulator and developer productivity by reducing the discussion time required in the consenting process. • Will provide more realistic and scientifically credible estimates of collision numbers due to the inclusion of uncertainty and variability in the output figures. Currently only a point estimate is produced. The most significant impact is likely to be realised when considering cumulative impacts of multiple wind farms, such as those in the North Sea."
+5e6109755848f6.80622382,,,,,"Automated data assistant for systematic review data extraction
+
+A web-based tool for presenting machine learning-generated predictions to a user performing data extraction for systematic review. The tool serves two purposes: it functions as a prototype of a fully-fledged system we hope to deploy, and also as a tool to investigate user perceptions of different methods of interacting with machine learning predictions and automation.
+
+The study this software relates to is currently being finalised, so there are no outputs as yet."
+5e67d5334b7944.95604768,CandiMeth,,CandiMeth | CANDIdate METHylation,,"CandiMeth- a software tool for quantifying and visualising DNA methylation changes
+
+DNA methylation microarrays are widely used in clinical epigenetics and are often processed using R packages like ChAMP or RnBeads by trained bioinfomaticians. However, looking at specific genes requires bespoke coding which wet-lab biologists or clinicians are not trained for. This leads to high demands on bioinfomaticians, who in turn may lack insight into the specific biological problem. We therefore wished to develop a tool for mapping and quantification of methylation differences at candidate genomic features of interest, without using coding, to bridge this gap. We therefore generated the workflow CandiMeth (CANDIdate METHylation) in the web-based environment Galaxy. CandiMeth takes as input any table listing differences in methylation generated by either of the popular R-based packages above and maps these to the human genome. A simple interface then allows the user to query the data using lists of gene names. CandiMeth generates 1)Tracks in the popular UCSC genome browser with an intuitive visual indicator of where differences in methylation occur between samples, or groups of samples 2) Tables containing quantitative data on the candidate regions, allowing interpretation of significance. In addition to genes and promoters, CandiMeth can analyse methylation differences at LINEs and SINEs. Cross-comparison to other open-resource genomic data at UCSC facilitates interpretation of the biological significance of the data and the design of wet lab assays to further explore methylation changes and their consequences for the candidate genes. CandiMeth allows rapid, quantitative analysis of methylation at user-specified features without the need for coding and is freely available through Github
+
+The software has been used in a number of our published papers (many listed against this award), done in collaboration with colleagues from a range of disciplines, and is empowering those in the life sciences to carry out their own analyses of epigenetic alterations without the need for extensive bioinformatics support."
+5e4a98b397bae7.02893828,Merlin,Apache License Version 2.0,Merlin,Apache License Version 2.0,"Merlin
+
+Merlin: The Neural Network (NN) based Speech Synthesis System This repository contains the Neural Network (NN) based Speech Synthesis System developed at the Centre for Speech Technology Research (CSTR), University of Edinburgh. Merlin is a toolkit for building Deep Neural Network models for statistical parametric speech synthesis. It must be used in combination with a front-end text processor (e.g., Festival) and a vocoder (e.g., STRAIGHT or WORLD). The system is written in Python and relies on the Theano numerical computation library. Merlin comes with recipes (in the spirit of the Kaldi automatic speech recognition toolkit) to show you how to build state-of-the art systems. Merlin is free software, distributed under an Apache License Version 2.0, allowing unrestricted commercial and non-commercial use alike.
+
+Reproducible research"
+5e4a990907b3d3.33927655,Ossian,,Ossian,,"Ossian
+
+Ossian is a collection of Python code for building text-to-speech (TTS) systems, with an emphasis on easing research into building TTS systems with minimal expert supervision. Updates to this repository occurred in the SCRIPT project.
+
+Reproducible research"
+5e4a9873eb4ef1.09506719,Ophelia,,Ophelia | dc_tts,,"Ophelia
+
+A modified version of Kyubyong Park's dc_tts repository, which implements a variant of the system described in Efficiently Trainable Text-to-Speech System Based on Deep Convolutional Networks with Guided Attention.
+
+Reproducible research"
+5e4a995175fb62.79520450,Waffler,,Waffler,,"Waffler
+
+waffler This repository contains code used to build the proposed systems presented in the following paper: @inproceedings{watts2019speech, title={Speech waveform reconstruction using convolutional neural networks with noise and periodic inputs}, author={Oliver Watts and Cassia Valentini-Botinhao and Simon King}, booktitle={2019 {IEEE} International Conference on Acoustics, Speech and Signal Processing, {ICASSP} 2019}, year={2019} } The instructions below explain how to produce a system comparable to the new system (P0) proposed in that paper.
+
+Reproducible research"
+5e4a99ba2ee896.10056517,Snickery,,Snickery,,"Snickery
+
+nickery This repository contains code used to build the proposed systems presented in the papers Exemplar-based speech waveform generation and Exemplar-based speech waveform generation for text-to-speech. Exemplar-based speech waveform generation @inproceedings{watts18examplar, title = {Exemplar-based speech waveform generation}, author = {Oliver Watts and Cassia Valentini-Botinhao and Felipe Espic and Simon King}, booktitle = {Interspeech}, year = {2018}, } The first part of this README is about use of scripts: script/train_simple.py script/synth_simple.py... which can only build a few restricted types of system (selection of epoch-based fragments, greedy search only). They can be used to replicate the system proposed in the paper Exemplar-based speech waveform generation
+
+Reproducible research"
+56ddabfb0d62f5.34451268,WHALES,,WHALES | Warwick HAll-MHD Linear Eigenvalue Solver,,"WHALES - Warwick HAll-MHD Linear Eigenvalue Solver
+
+A Hall-MHD software written in C++ that allows the investigation of high-frequency wave modes in two-dimensional plasma equilibria, with special application in magnetically confined fusion plasmas.
+
+Allows to model high-frequency MHD modes seen by MAST at CCFE, first publication by Sharapov et al. (2015)."
+65f1d0b04d99a1.14074293,QCrBox,version (March 2024),QCrBox | Quantum Crystallography Box,version (March 2024),"QCrBox
+
+The QCrBox (Quantum Crystallography Box) is the core product to be developed during this award. The current version (March 2024) is an alpha developer release version. It is functional, and several sample applications are included. The documentation is up to a standard that knowledgeable developers and contributors can work with the software.
+
+This product will keep all participating crystallographic software (contributions are open to all) under one umbrella. The QCrBox manages the data flow of the crystallographic data between the various participating software; installation can be local, in a local cloud or public clouds; access is via any standard browser. This will be the future of crystallography."
+67d2e1d7973d89.84967873,QCrBox,,QCrBox,,"QCrBox
+
+The software is still under development. This is the declared outcome and purpose of the QCrBox Project. Please refer to the website at
+
+The software is still under development. Please refer to https://qcrbox.github.io/QCrBox/"
+58b95be8ac3281.85979872,Mouse Atlas,,Mouse Atlas | ma-tech,,"Mouse Atlas GitHub repository
+
+All the woolz image-processing software, applications and the IIP3D 3D tile-image servers re now available from the ma-tech github repository.
+
+The woolz technology is gradually being adopted to handel very-large 3D image voumes by a number of resources such as IMPC and DMDD."
+56dec557ba27b1.86039340,OpenFOAM,,OpenFOAM,,"OpenFOAM Potential Flow solver
+
+Developed a stable and accurate surface-tracking Potential Flow solver for OpenFOAM to model non-overturning water waves. This will eventually become open-source but is currently being integrated with OpenFAOM incompressible and compressible Navier-Stokes solvers. Eventually, fully integrated numerical wave tank will be produced.
+
+n/a yet."
+56dec9e1420e55.30427599,Virtual Source Method solver,,Virtual Source Method solver | Virtual Source Model,,"Virtual Source Method solver
+
+Virtual Source Model is a novel method for modelling non-overturning waves using integral equation methods. Method has been tested in various scenarios and will be developed to integrate with incompressible and compressible Navier-Stokes solvers in OpenFOAM. Abstract outlining method accepted for presentation at ISOPE 2016.
+
+n/a yet."
+604914c2aaed87.16401782,Landslide Tracker,,Landslide Tracker,,"Application: Landslide Tracker
+
+The Landslide tracker application allows volunteers to share the location of landslides and rains across the world. The volunteers can upload the location, event date, images, comments and answer questions. The volunteers can also update the information. The application presents the available events to all the users through the map and list interface.
+
+The landslide tracker app is now being used by NGOs and District/Sub-district Disaster Officials in Darjeeling and Nilgiris Districts. The landslide tracker app software is by Amrita University with content developed by the LANDSLIP consortia."
+604916a189f951.76998174,Lanslide Tracker,,Lanslide Tracker,,"Webtool: Lanslide Tracker
+
+This webtool for landslide tracker has the same questions as an app, and allows users to upload information related to landslides and rainfall, along with seeing the output of the landslide they or others have used. Software developed by Amrita University. Methodology and questions developed through frequent exchanges between Amrita University, GSI, KCL, BGS, and two NGOs (Keystone and Save the Hills).
+
+Used during the Monsoon 2020 season by the NGOs and District Officials in Darjeeling and Nilgiris to gather landslide data and enhance the Indian National Inventory (and thus improvements to the LANDSLIP landslide forecast bulletin)."
+58c6c586be32d4.20155677,,,,,"Software for interpreting Absorbance Spectra
+
+CEH developed a Matlab program for analysis of the full waveform spectra from the instrument. The software used Ed Tipping's algorithm for prediction of DOC in mg/l, using a pair fo wavelengths in the range 290 to 350 nm. The tool estimates extinction coefficients for any pair of wavelengths, before applying these values before calculating an estimate of DOC.
+
+The software was made in house, and was only used by the project team for testing the output of the device."
+58c6c66e27b126.42663860,UV Vis FFTs system,,UV Vis FFTs system,,"Micro - UV Vis FFTs system
+
+The instrument, as developed to date under CLASP, represents an advance on the current type of FTS instruments. It provides the same advantages over grating-based spectrometers that are common to Michelson FTIR (Fourier Transform Infrared) instrumentation, i.e. high spectral resolution and higher signal to noise ratio in comparison to grating based spectrometers, Crucially however, the microFTS has no moving components, the instrument is inherently stable and has a temporal advantage over current FTS instruments, since there is no need to scan a mirror to generate an interferogram. These stability and temporal advantages make the instrument particularly well suited for dynamic environments under high flow. The static optical configuration is arranged such that the interferogram is dispersed spatially along a focal plane, where a detector array is positioned. In this configuration the interferogram is sampled at discrete locations determined by the architecture of the pixel elements within the detector array. The microFTS, shown in Figure 1, utilises a simple optical arrangement to split and then recombine light to form a complex modulated interference pattern (known as an interferogram). The frequency spectrum of the source radiation is obtained by applying a Fourier transform to the recorded interferogram. During the CLASP project the microFTS was developed optically for the UV part of the spectrum, incorporating a UV enhanced back illuminated CCD, similar to the EHD imaging GMBH SciCam-UV device which operates from 120 to 1000nm. CEH provided a range of long-term monitoring field sites for field testing of prototypes.
+
+Until the instrument noise is dealt with the system cannot be used in the field or lab as a technical system."
+58c6c6c9dbba73.72080236,,,,,"Software for interpreting CCD data and delivering a spectra
+
+Software for interpreting CCD data, removing pixel level noise, and delivering an absorbance spectra
+
+The software enable the development of the instrument system to date."
+5e69fbff0b6468.65042534,,,,,"Making of the Museum of Education, Kosovo
+
+Design of the webpage, with animation - provided by Linda Gusia
+
+To be completed by Linda Gusia"
+5e42c868932752.60351886,,,,,"Web-based app to enhance communication between Ethiopian parliamentarians and citizens, by Mercy Mulugeta and Fitsumbirhan Araya
+
+The Web-based App is a platform that links Ethiopian parliamentarians and their constituents, enhancing political communication and engagement in a country transitioning to democracy.
+
+The website has brought together students and parliamentarians. Students have been engaging in discussion with their parliamentarians and asking for clarifications on parliamentary decisions."
+58c819486c6019.38827614,Kilombo,,Kilombo | Kilobot,,"Kilombo
+
+A Kilobot simulator to enable effective research in swarm robotics
+
+TheKilobotisawidelyusedplatformforinvestigationofswarmrobotics. Physical Kilobots are slow moving and require frequent recalibration and charg- ing, which significantly slows down the development cycle. Simulators can speed up the process of testing, exploring and hypothesis generation, but usually re- quire time consuming and error-prone translation of code between simulator and robot. Moreover, code of different nature often obfuscates direct comparison, as well as determination of the cause of deviation, between simulator and actual robot swarm behaviour. To tackle these issues we have developed a C-based simulator that allows those working with Kilobots to use the same programme code in both the simulator and the physical robots. Use of our simulator, coined Kilombo, sig- nificantly simplifies and speeds up development, given that a simulation of 1000 robots can be run at a speed 100 times faster than real time on a desktop com- puter, making high-throughput pre-screening possible of potential algorithms that ould lead to desired emergent behaviour. We argue that this strategy, here specif- ically developed for Kilobots, is of general importance for effective robot swarm research. The source code is freely available under the MIT license."
+66453443d230a9.76226064,RUN_OrbitExamples,,RUN_OrbitExamples | RUN_Histogram,,"Statistics of a chaotic recursion relation with Van Hove singularities
+
+MATLAB code used to generate the numerical results in the paper ""Van Hove singularities in the density of states of a chaotic dynamical system"" by Bryn Davies. RUN_OrbitExamples.m can be used to generate plots of an orbit given suitable initial conditions. RUN_Histogram.m generates histograms of the distribution of orbits of the recursion relation, with initial conditions drawn from given distributions."
+67bf665887b6d3.42798874,,,,,"Landscape theory for the generalised capacitance matrix
+
+Matlab code used to compute the capacitance matrix for a collection of spherical particles, which can have arbitrary positions in three-dimensional space. A multipole expansion is used, in terms of a basis consisting of spherical harmonics. After generating the capacitance matrix with the routine MakeC_mn.m, the eigenvectors are computed. Then, the landscape and the upper landscape, as defined in the reference [Landscape of wave localisation at low frequencies, Davies & Lou, 2023], are computed. The code can be executed by running the file RUN_example.m in Matlab, which distributes 15 unit spheres on the z=0 plane, as a demonstrative example."
+67bf66219f5142.31196478,,,,,"Bloch spectra of one-dimensional halide perovskite photonic crystals
+
+Matlab code to compute the Bloch spectra of a one-dimensional photonic crystal. Transfer matrices are used to compute the spectra. The crystal has alternating layers of air and a material that has dispersive properties, given by a model based on the permittivity of halide perovskites. The material parameters can be modified by altering the parameters alpha, beta and gamma. See the paper The effect of singularities and damping on the spectra of photonic crystals by Alexopoulos and Davies for details of the problem formulation and some exemplar figures."
+66453443d23fe5.29876119,RUN_OrbitExamples.m,,RUN_OrbitExamples.m | RUN_Histogram.m,,"Statistics of a chaotic recursion relation with Van Hove singularities
+
+MATLAB code used to generate the numerical results in the paper ""Van Hove singularities in the density of states of a chaotic dynamical system"" by Bryn Davies. RUN_OrbitExamples.m can be used to generate plots of an orbit given suitable initial conditions. RUN_Histogram.m generates histograms of the distribution of orbits of the recursion relation, with initial conditions drawn from given distributions."
+6737c493573c80.02376547,,,,,"Code for ""Exponentially localised interface eigenmodes in finite chains of resonators"""
+6737c4935724a0.30047413,,,,,"Code for ""Exponentially localised interface eigenmodes in finite chains of resonators"""
+67c5c9c0c81a07.39442806,The U2H map,,The U2H map,,"The U2H map
+
+Fast numerical computation of significant wave height anomaly for arbitrary currents and background wave spectrum.
+
+Use to analyse SWOT significant wave height data."
+58c68589e66c46.43380713,SKA,,SKA | SDP | Algorithm Reference Library,,"SKA SDP Algorithm Reference Library
+
+The software is a reference implementation of the imaging and calibration algorithms required for SKA imaging. It is written in python and will be delivered to the SKA Organisation as part of the deliverables form the design work. The latest version of the library has also significant performance and scalability itself in conjunction with the DASK execution framework / environment
+
+This will be the first end-to-end reference library for radio astronomy software. It enables us to engage with industry in considering the next construction phase of the programme providing a reference for critical software elements."
+5c836a7f7bd382.90533028,SKA,,SKA,,"SKA Science Data Processor Architecture
+
+This is a software architecture and associated prototype code for the SKA Science Data Processor. The software implements a novel architecture for a highly scalable data analytics engine able to scale to at least 250 PFlop performance. The design is highly innovative and supports extensibility and maintainability as key drivers as well as performance.
+
+Although this product has been developed for the SKA it has wide potential applicability to any problem requiring at-scale data analytics"
+5c8358e9402093.73129446,Scientific OpenStack,,Scientific OpenStack,,"Scientific OpenStack
+
+The software has been developed as part of the SKA Science Data Processor Platform. It adds new functionality to the OpenStack platform to enable high performance workflows and other monitoring. The software has been added back into the main OpenStack repository for general use.
+
+This software has wide applicability outside of radio astronomy and the SKA project for which it is developed and at least one company, StackHPC are taking this forward in a commercial context"
+r-4634393001.5660756fd64c48,SKALA,4,SKALA,4,"SKALA4
+
+The SKALA is a novel antenna design for low-frequency radio astronomy offering excellent performance over a wide bandwidth from 40-800MHz. The antenna is optimised for low-noise performance and sky coverage. The latest version of the antenna has significant design improvements including a flatter bandpass and better design for mass manufacture
+
+This antenna design is currently the favoured design of antenna for the SKA low-freqency aperture arrays. In the final SKA approximately 3,000,000 antennas of this sort will be deployed. The antenna will also likely be adopted (or variants of it) for a"
+67d2e4e5e7c1d8.24359842,,,,,"Two-stage bin-packing algorithms
+
+New two-stage algorithms were implemented by Leeds students on summer internship. The link includes the summary of computational results.
+
+No impact yet. We intend to continue this work as part of students' projects."
+64132981d80d98.68756338,HAWK,,HAWK,,"HAWK
+
+Open source framework for malware detection through heterogeneous graph attention networks
+
+The accompanying paper has attracted 26 citations according to Googles Scholar. The software usage is harder to evaluate."
+65f2fc295339c3.24859085,LIME,,LIME,,"LIME: implementation of the efficient method for extracting extract high-quality network representation of dynamic information networks
+
+LIME is an advanced deep representation learning framework that can effectively extract high-quality network representation with significantly reduced memory footprints and computational time. The enhanced representation is critical to the procedure of decision making, such as scheduling or anomaly detection.
+
+LIME has been used in an industrial anomaly detector to detect abnormal user behaviour."
+640f65c5917bd1.37392993,Vectorpack,,Vectorpack,,"Vectorpack
+
+C++ library of optimisation algorithms for the Vector Bin Packing problem. It contains C++ implementations of all algorithms presented in our paper ""Classification and evaluation of the algorithms for vector bin packing"" (submitted to Computers and OR and available in pre-print version at ).
+
+Researchers of the Mathematical Institute of Serbian Academy of Sciences and Arts (Ðorde Stakic, Tatjana Davidovic, Ana Anokic) have used VectorPack library and the associated datasets in evaluation of their findings. VectorPack is in use by UG and PG students of the University of Leeds for their project work. It has been also used by the Poznan University of Technology (Poland) in a student's project supervised by Prof. Joanna Józefowska."
+58b991289e0578.92191296,AVENGEME,,AVENGEME,,"AVENGEME
+
+Estimation of genetic model parameters from polygenic association statistics
+
+Used as a research tool by a number of independent groups."
+65f087930b8404.34943185,TalkTogether,,TalkTogether,,"The TalkTogether Assessment App for Android Phones
+
+This assessment app works on android phones after the freely downloadable Kobo Collect app has been installed via Google Play. The app was developed following pilot testing with five and six year olds in two languages. Data may be collected via pre-set tests accessible through a QR code, or customized tests set up manually by a user such as a class teacher or a local researcher of child outcomes. Tests piloted using the app used pictures (essential for child language testing), local scripts (essential for countries with Asian scripts), and simple layouts (essential for clarity on small phone screens). Use of the Kobo Connect Platform allows upload of data after the assessor reaches a place with stable internet connectivity. The user manual for use of this app was developed following cognitive interviews with teachers similar to the group the app aims to support. The Manual mainly uses screen shots and simple flow diagrams to help navigate the system from download to assessment to upload of test data and its first interpretation. A section on Frequently Asked Questions is based on the pilot and cognitive interviews. The app is for lay users including teachers, librarians and volunteers working with 3- to 9-year-olds in low- and middle-income country contexts to assess oral language ability. Child researchers may also use the app.
+
+We are yet to see notable impacts from the application as we are looking at usage of this application in a trial over the coming year."
+67d15fab8c0f23.02171612,MDF (Model Description format),,MDF (Model Description format),,"Model Description Format (MDF) UI
+
+MDF (Model Description format) is an open source, community-supported language specification and associated library of Python tools for expressing computational models in a form that allows them to be exchanged between diverse programming languages and execution environments. The overarching aim is to provide a common format for models across computational neuroscience, cognitive science and machine learning. We have recently developed a new web based interface for interacting with MDF models allowing model in the langauge to be run wthout installing any code.
+
+This application makes it possible for new users to use the MDF language without coding for the first time and view/modify/simulate models in the standardised format for the first time. This will significantly help with the uptage of the new standard."
+56d9a075202a75.37552439,Proteolabels,,Proteolabels,,"Proteolabels
+
+Proteolabels is software for SILAC-style quantification in proteomics. The software has been licenced from University of Liverpool to Omic Analytics Ltd. for further develop and support. The software is onward licenced to Waters Corp for internatinoal sale
+
+The software has been licenced to start-up company, and is now being sold internationally by Waters Corp."
+67bc332abe0f38.53287755,,,,,"Pipeline for DNA methylation array construction
+
+The pipeline is to design DNA methylation arrays in livestock. We'll put the tool in the public domain, hopefully, in the coming months.
+
+Not yet."
+56dd83539a9004.50777475,,,,,"Enhancement of secondary ionisation using proton-containing cluster beams
+
+A massive water cluster ion beam source has been developed that increases the level of ionisation observed during molecular ToF-SIMS analysis by x10-100. This provides associated levels of increased sensitivity in the 2D and 3D characterisation of molecular surfaces.
+
+Commercialization of a water cluster primary ion beam system by UK SME Ionoptika Ltd."
+623069f1d212b6.62286650,Stochastic Hyperspace Embedding and Projection (SHEAP),,Stochastic Hyperspace Embedding and Projection (SHEAP) | Stochastic Hyperspace Embedding And Projection | SHEAP,,"Stochastic Hyperspace Embedding and Projection (SHEAP)
+
+Stochastic Hyperspace Embedding And Projection (SHEAP) is a dimensionality reduction method designed for visualising potential energy surfaces. Computational structure prediction can assist the discovery of new materials. One searches for the most stable configurations of a given set of atomic building blocks, which correspond to the deepest regions of an energy landscape-the system's energy as a function of the relative positions of its atoms. To explore these landscapes efficiently, it is important to understand their topologies. However, they exist in spaces with very large numbers of dimensions, making them difficult to visualise. SHEAP uses dimensionality reduction through manifold learning to effectively visualise the distribution of stable structures across a high-dimensional energy landscape.
+
+The SHEAP code is being routinely used in our structure searches to map the energy landscape, and help to steer the searches."
+641039de63ce16.16529572,EDDP,,EDDP | Ephemeral Data Derived Potentials,,"EDDP
+
+Ephemeral Data Derived Potentials (EDDP): The ddp package contains a suite of tools to construct and test data derived interatomic potentials. They are designed to be used with the airss first principles structure prediction package. Ab initio random structure searching (AIRSS) can be used to generate data, and exploit the generated ddp potentials to potentially accelerate searches. They are referred to as ephemeral data derived potentials as they are designed to be constructed for a particular set of structure searching parameters, discarded and regenerated as those parameters change. The methodology is introduced in Pickard, Ephemeral data derived potentials for random structure search, 2022.
+
+The EDDP package has been downloaded over 140 times since its release - an entirely organic uptake, as the focus has been on exploring its impact locally. Given its compatibility with the CASTEP and AIRSS codes there is scope for significant adoption over time."
+5a9ea8a957e689.88727889,AIRSS,,AIRSS | Ab initio Random Structure Searching,,"AIRSS
+
+Ab initio Random Structure Searching (AIRSS) is a very simple, yet powerful and highly parallel, approach to structure prediction. The concept was introduced in 2006 and its philosophy more extensively discussed in 2011. Random structures - or more precisely, random ""sensible"" structures - are generated and then relaxed to nearby local energy minima. Particular success has been found using density functional theory (DFT) for the energies, hence the focus on ""ab initio"" random structure searching. The sensible random structures are constructed so that they have reasonable densities, and atomic separations. Additionally they may embody crystallographic, chemical or prior experimental/computational knowledge. Beyond these explicit constraints the emphasis is on a broad, uniform, sampling of structure space. AIRSS has been used in a number of landmark studies in structure prediction, from the structure of SiH4 under pressure to providing the theoretical structures which are used to understand dense hydrogen (and anticipating the mixed Phase IV), incommensurate phases in aluminium under terapascal pressures, and ionic phases of ammonia. The approach naturally extends to the prediction clusters/molecules, defects in solids, interfaces and surfaces (interfaces with vacuum). The AIRSS package is tightly integrated with the CASTEP first principles total energy code. However, it is relatively straightforward to modify the scripts to use alternative codes to obtain the core functionality, and examples are provided. The AIRSS package is released under the GPL2 licence.
+
+It appears that researcher are routinely using AIRSS."
+65df8e6bed1290.44058928,Multiple-measurement-MPF,,Multiple-measurement-MPF,,"codes of Multiple-measurement-MPF.rar
+
+The data processing codes of Multiple-measurement.(for the proposed MPF method.)"
+65df8e758a7e47.21492836,Multiple-measurement-MPF,,Multiple-measurement-MPF,,"codes of Multiple-measurement-MPF.rar
+
+The data processing codes of Multiple-measurement.(for the proposed MPF method.)"
+67cee8dbbb6f67.37282649,dlpoly,,dlpoly | DL_POLY,,"dlpoly-py
+
+DL_POLY python companion-package
+
+python utility for dlpoly"
+67cee949203021.03943101,janus-core,,janus-core,,"janus-core
+
+Tools for machine learnt interatomic potentials
+
+tool that support multiple machine lernt interatomic potentials."
+67cee9f37c1fd7.75678054,dlpoly,5.3.0-pre,dlpoly,5.3.0-pre,"dlpoly 5.3.0-pre
+
+classical molecular dynamics
+
+parallel molecular dynamics agnostic to the type of system used"
+65eeb996358bb5.40036038,onetep,,onetep,,"onetep
+
+onetep is linear scaling density functional theory code. under a commercial license free to use for academics
+
+modernise the building system, moving to CMake a cross os building system. adding testing infrastructure and automatic documentation generation."
+604a27241a2668.36367234,HawkPi,,HawkPi,,"HawkPi: a low-cost, Raspberry Pi-powered multi-spectral imager for remote sensing
+
+HawkP is a low-cost, Raspberry Pi-powered multi-spectral imager for remote sensing. The size of a tissue box, HawkPi houses 6 Raspberry Pi cameras connected to Raspberry Pi Nano computers. The device is capable of recording images in 6 different filters, which can be customised by changing the faceplate protecting the camera lenses. Its design enables it to be mounted under a small UAV to acquire images from the ground. The system will be presented in a peer-reviewed journal, with the blueprints for the technical design made available open source as well as the control and analysis software.
+
+Commercial multi-spectra cameras are relatively expensive (~> £10k) and therefore need to be handled with care when conducting fieldwork and not an easy purchase option in developing countries. HawkPi attempts to address this shortcoming. It can either be used on its own for remote sensing or as a way of producing quality quantitative data as a way of obtaining ground truth for satellite imaging, for instance. Its use is still in early days, with testing and commissioning to be completed."
+64104492e34f61.42252869,ViMMS,2.0,ViMMS,2.0,"ViMMS 2.0: A framework to develop, test and optimise fragmentation strategies in LC-MS metabolomics
+
+A framework to develop, test and optimise fragmentation strategies in LC-MS metabolomics"
+6047968de636d4.83235410,CemrgApp,,CemrgApp,,"CemrgApp: An interactive medical imaging application with image processing, computer vision, and machine learning toolkits for cardiovascular research.
+
+The Cardiac Electro-Mechanics Research Group Application (CemrgApp) is a platform with custom image processing and computer vision toolkits for applying statistical, machine learning, and simulation approaches to cardiovascular data. CemrgApp provides an integrated environment, where cardiac data visualisation and workflow prototyping are presented through a common user friendly graphical interface. CemrgApp at present supports:
+
+CemrgApp has provided a common platform for medical image analysts and cardiologists to cooperate on various applications, with a focus on translation. It has led to a retrospective and now preprocedural planning in a prospective clinical trial (Fire and Ice, Gov Identifier: NCT03706677), provided the foundation for research contracts with industrial partners (Medtronic, EBR, Abbott), and contributed to an EPSRC project grant, NIH R01, ERC fellowship, BHF fellowship, MRC fellowship, BHF programme grant, and Wellcome programme, building a large cohort of patient-specific atrial models for computational modelling studies. The app has also delivered ad hoc solutions to international cardiac research groups based at Stanford's mechanical engineering department, the Catholic University of Louvain in Belgium, the Amsterdam UMC, bioengineers at the University of Washington, cardiologists at the University of Oxford, and the department of medical biophysics at the University of Toronto. Research software from the AI centre has also been planned to become available in the app. Overall, CemrgApp has provided support for more than 30 journal, conference, and abstract publications."
+622af53a5375f9.79167653,,,,,"Customized CMS metadata models
+
+A highly customized CMS platform based on Omeka. The customization was a result of debates within the research consortium around metadata models for Sound categories and genres. It has also allowed for the Toraja website (migration of a Flash application to an web open source technology) •Migration from flash interface to web site •Preparation of 10,000 data files for migration to the EHESS research data repository, Didomena We have also worked with a choice of a logicist reasoning visualization •Preparation of audio and visual data •Creation of specifications for the production of a website •Choice of partners (It, Designer, Ux, hosting university)
+
+The customization of the metadata fields has allowed the three discovering partnerships to input data without the colonial categories of authorship or scale models that are eurocentric. https://omekas.seasia-hearing.org/admin/item. Each member of the consortium has been adding data to the CMS as our research continues."
+623053007985e4.44635247,,,,,"Decolonizing South East Asian Sound Archives Portal site
+
+The web application tool is an informational hub that gives details on the initiatives and research outputs of the project.
+
+We have been able to use the blog feature of the site to post real time talks and engagements, as well as announce fellowships and calls for proposals through the site."
+640cac412318c9.05816881,Songs of the thrice-blooded land-Ritual music,,Songs of the thrice-blooded land-Ritual music,,"Songs of the thrice-blooded land-Ritual music from Toraja
+
+The digital platform and mobile application is a retooling of a collection of almost extinct ritual music of the Toraja from Sulawesi in Indonesia recorded by Dana Rappoport between 1991 and 2005, shaped into an interactive multimedia website formatted from a now obsolete DVD. The platform will showcase a unique online study of the ritual music of the Toraja people in Sulawesi - musical heritage that belongs to Austronesian cultural stratum established in Indonesia around 3000 BCE, now on the brink of extinction. The anthology, published in 2009, gives access to pre-colonial and pre-Christian Torajan music, practiced by only 5% of Toraja people resisting Christian and colonial cultural impositions. It presents an entire ritual cycle: 40 hours of songs and poems, translated into three languages (Indonesian, English, French) and accompanied by extensive documentary material (2000 photographs and 120 minutes of video).
+
+Still in development, the multi-media platform will allow for access to the video and its recordings from Songs of the thrice-blooded land . The intended audience - focussing more on the culture bearers in Indonesia, has shaped the direction of the platform towards being mobile-friendly. ( A majority of users of digital technology use their mobile phones to access information)."
+640ca6197baa61.76621816,Southeast Asia Hearing,,Southeast Asia Hearing,,"South East Asia Hearing Aggregated Knowledgebase
+
+A digital platform aggregating the newly disclosed collections ( Jaap Kunst Collection, the BBC Soundscapes of Empire and the CNRS ) with access to other digital sound archives in Southeast Asia and Europe.
+
+This is a test site in development by the DECOSEAS consortium. Southeast Asia Hearing is a digital platform that provides access to three unique, rare, fand previously barely accessible sonic and musical collections from Southeast Asia located in Europe, namely: - The Jaap Kunst Collection (NL), - The BBC Empire Service broadcasts (UK), - The CNRS /Musée de l'Homme sound archives, and the Toraja collection (FR), The collections are put together in a common model designed in partnership with scholars, artists, local societies from Southeast Asia. The platform therefore innovates with a new digital curational framework thought collaboratively. The Southeast Asia Hearing portal has been built for broader interactions with external contributors. In order to optimize open access and user-friendliness, Southeast Asia Hearing enables internet users in Southeast Asia, not only to consult the material, but also to enrich the collections' meta-data. It therefore allows the exchange of knowledge and ideas between people in Southeast Asia and diasporic communities either in Europe or elsewhere, transferring curatorial agency to these stakeholders. Through the online constellation of material, visitors are able to employ the material for their own ends and get in touch with each other, building a community of academic and non-academic experts on the virtually presented sonic material. The Southeast Asia Hearing platform aims at gathering material from SEA both other European sound archives, as well as Southeast Asian sound archives, positioning itself as a discussion platform about access to, agency over, and dialogue about heritage curation and participation. It builds on existing expertise with metadata aggregation and multilingualism of the europeana.eu project, and it conforms to intellectual property rules concerning public domain data such as the ""Rights Labelling Guidelines"". While working closely with europeana.eu partners, the Southeast Asia Hearing portal has the objective to accentuate curatorial practices that might be unarticulated within mainstream Europe-based heritage discourses. The digital platform Southeast Asia Hearing is part of the transnational DeCoSEAS (Decolonizing Southeast Asian Sound Archives) research project, funded by JPI-CH (see Institutions and Partners). It executes the project's objective of renegotiation of established understandings of heritage curation. Through Southeast Asia Hearing among other working packages, DeCoSEAS is a pilot study to adopt a knowledge chain with three formative orientation points: the improvement of access to heritage, the transfer of agency to stakeholders of heritage, and the diversification of the dialogue about heritage curation, while interrogating the colonial patrimony of archives. The collaborative digital curation, online access, and community building will enable the DeCoSEAS team and the global academic community in heritage studies to implement changes in the curation of cultural heritage by adjusting criteria for inclusion and exclusion and for the establishment of taxonomic archival categories. The focus on the sound that can be heard, sonically adapted and reiterated by many actors simultaneously, both individually and collectively, secures this rethinking of heritage curation as polyphonous and time-bound. DeCoSEAS, therefore, employs a paradigm-shifting methodological approach focused on hearing and listening as dialogical modes of knowledge formation. The project strives for the inclusion of voices, stances, and interpretations that have hitherto remained unheard in existing discourses about heritage by attending to multiple, time-bound and intricately entangled voices simultaneously (those recorded from the past and those from SE Asian partners today). The objectives constitute DeCoSEAS envisaged decolonization of heritage curation that acutely responds to current public and academic debates on de/colonization and heritage restitution. These action plans, aim to provide new insights into new practices of heritage curation and participation."
+640caa7e709fb0.12551968,Aggregating,,Aggregating,,"Aggregation of International sound archives of CNRS / Musée de l'Homme - Paris
+
+Aggregating platform for the CNRS and the DECOSEAS site. The International sound archives of CNRS / Musée de l'Homme encompass field recordings of music and oral traditions from around the world, from 1900 to the present. The establishment of these archives represents a long process begun by the musicologist André Schaeffner in the 1930s to collect, organize and archive audio recordings such as the Paris Universal Exhibition cylinders (1900). These audio materials were preserved in the newly established Phonothèque in the Département d'Ethnologie Musicale of the Musée d'ethnographie du Trocadero in Paris. In 1937, the Musée d'ethnographie became the new Musée de l'Homme. In 2009, the Musée de l'Homme was closed for renovations, and the audiotapes transferred to the French National Library, where the digitizing process has come to an end and put online through the Research Centre for Ethnomusicology (CREM). Today, around 30 000 audio and video files are available online for a wide audience, including ca. 3 500 recordings from Southeast Asia and Austronesian World (Vietnam, Cambodia, Laos, Burma, Philippines, Malaysia, Taiwan, Indonesia, East Timor, Papua), with main collectors being Jose Maceda, Nicole Revel, Georges Condominas, Louis Berthe, Jacques Dournes, Dana Rappoport, etc.
+
+The site is still in development."
+6402f9b471f848.31375971,Jaap Kunst,,Jaap Kunst,,"Jaap Kunst
+
+The web application is a knwledgebase of The Jaap Kunst collection, located in Amsterdam under the curatorship of Barbara Titus. The Jaap Kunst is an ethnographic sound collection. Jaap Kunst (1891-1960) recorded a wealth of music and sound from the Dutch East Indies between 1919 and 1934 of more than 400 of wax cylinders. His collecting methods adhered to colonial stratifications of society and the scientific (archeological and botanical) classification norms of the time. His collection contains anonymized sound specimens representing distinct and timeless cultures. Collecting and classifying the peoples that inhabited the empire was intended to bolster the notion of it as empire. These methods were seminal to the development of a new scholarly practice (ethnomusicology) that is currently established as an academic discipline throughout the world, and of which Kunst is widely considered to be a ""founding father"". His sound archive has been digitized in the Phonogrammarchiv in Berlin, but was not available online. Since Kunst recorded music from the entire archipelago under Dutch rule, the collection has raised the interest of national Indonesian institutions (Museum Nasional [AP]) and government (Ministry of Culture and Education) since it is considered representative for the current Indonesian nation state whose borders coincide with those of the Dutch East Indies. The digital platform seeks to make the Jaap Kunst sound collection discoverable but also enriched through the creation of correlating links to Jaap Kunst letters and photos related to the individual sound recordings.
+
+This web tool is still in development, but its prototype is undergoing testing by consortium partners in South East Asia. Because of the access granted by the site, the project has been able to gather fellowship proposals based on accessing the Jaap Kunst materials."
+6402f8e551eef7.36235494,,,,,"Redesign and Addition of Features to the Informational Website
+
+The consortium partners worked on adding functionalities to the website to create greater engagement with the general public through interlinked blog posts and news stories. After a series of user testing with the partners in South East Asia, we decided to create a way for partners in South East Asia to post news and information on the site.
+
+This development allowed for greater engagement with the partners in South East Asia."
+6402f9dd071b01.73304020,Soundscapes of Empire,,Soundscapes of Empire,,"Soundscapes of Empire ( this site is still under development)
+
+Soundscapes of Empire ( BBC Broadcasts to and About South East Asia) gathered and instigated by Cristina Juan hold a diversity of recorded broadcasts. It includes recordings among others, of broadcasts by the BBC Empire Service to the Far East. Started in 1932, the BBC Empire Service occasionally recorded their broadcasts, often to enable recordings to be broadcast at different times. The audience to which the Empire Service broadcast was extremely diverse and transnational. Radio could be received beyond imperial borders. At the same time, broadcasts were tailored to the social and racial stratifications that featured colonial society, observing strict compartmentalization between colonial settlers, ""natives"", and local upper classes, and between languages. Recordings were expensive and only done for practical reasons. The idea that some recordings were important to keep for longer term re-use or historical reasons developed gradually and inconsistently across the BBC. Hence the recorded material is selective, but enables us to listen to voices that might otherwise remain unheard: commercially viable popular music of the time, political rallies, debates, voice inflections and sonic postures that positioned colonial subjects socially and ideologically - ranging from Cantonese opera concerts in Singapore to Indonesian president Sukarno's Independence Speech, and reports on European refugees during WWII in SE Asia f.e. The broadcasts make us hear the formative political events as much as the every-day life of people within and outside the British imperial sphere during late colonialism and early postcolonialism (1930s-1950s). There have been a number of preservation and digitization initiatives as the BBC transitions to an ""open archive"".
+
+Currently, the site is in development as we continue to gather materials that relate to the BBC in South East Asia from 1932-1960. Most of the sound archives are stored at the British Library, but as noted by Paul Wilson of the British Library, 40 percent of these materials remain uncatalogued. We are working with the British Library curators to synch the BBC archive accession numbers with the descriptions on recording labels as well as the BBC paper catalogs. We are also looking into the written archives at Caversham as well as residual recordings at the BBC Sound Archives to write a more detailed narrative of the history and reach of BBC broadcasts to South East Asia."
+18CA2B425D6,,,,,"Data Underpinning - Raman scattering with strongly coupled vibron-polaritons
+
+The attached data files underpin the publication ""Raman scattering with strongly coupled vibron-polaritons"". The following file types and formats are included: - cavity-raman-figures:.nb (this file contains all the figures and graphs oblained in this work; can be opened with Mathematica 10)"
+5c8a0f9d1d71e8.98020654,Integrated whole-energy system,,Integrated whole-energy system | IWES,,"Integrated whole-energy system (IWES) model
+
+Uniqueness of the model is in very granular spatial and temporal resolution while considering multi-energy vectors including electricity, heat, transport.
+
+Informing Government about the cost effectiveness of alternative decarbonisation pathways"
+5c75271bbc44c5.59868337,,,,,"Prototype for three-dimensional microwave imaging
+
+A microwave imaging prototype and testbed for stroke detection, which relies on a tomographic data acquisition system, innovations in the design of the system and the configuration of the setup, and a fully three-dimensional algorithm based on microwave tomography. In addition, brain-mimicking phantoms have been developed to test the potential of the hardware and algorithms to detect and monitor stroke. The system and testbeds are being developed/refined as the project continues. The focus of this prototype is to deliver a low-cost, operation-independent, portable system which could be used in China and other ODA countries for stroke detection and monitoring in rural areas, where access to hospitals and clinics with CT scanners is sparse.
+
+This prototype is enabling us to test our algorithms and confirm the potential of this device to be used for stroke applications. The prototype is designed with focus on low cost, and portability, so that it can be used in rural areas in China and other ODA countries, where CT scanners are less accessible."
+5e600141cda525.15727321,A 2P32T switch matrix,,A 2P32T switch matrix,,"A 2P32T switch matrix and its software
+
+We designed and fabricate a 2P32T switch matrix and its software. The software is ran on a PC with Windows OS. It can sweep all the antenna port automatically, as well as fetch the S-parameters from Keysight VNA by interactive control. Technical specs are listed below: 1. Number of input ports: 2; Output ports: 32; The signal on the input port can be switched to any one of the 32 output ports. 2. Frequency range: 10MHz~8GHz; 3. Isolation between ports: 90dB; 4. The worst insertion loss is 5.2dB @6GHz (2.2dB @1GHz); 5. Input power: 33dBm (CW); 6. Control mode: USB/ dial /RS232/TTL; 7. Switching time: no more than 250ns; 8. Interface mode: SMA Female input/output; 9. Status display: matrix switch status can be searched and read by hardware (LED) or computer software; 10. Dynamic range: 105dBc@10~800MHz; 95 dBc @ 1 ~ 2 GHz; 80 dBc @ 3 GHz ~ 5.8 GHz; 70 dBc @ 6 GHZ ~ 8 GHz. 11. Matrix switch size: 320mm×100mm ×32mm
+
+The product can replace expensive VNA's and thus save thousands of pounds toward realising a low-cost stroke scanner."
+58bc8e85a64e91.27347340,Dementia's Platform UK Cohort Selection Tool,,Dementia's Platform UK Cohort Selection Tool,,"Dementia's Platform UK Cohort Selection Tool
+
+Used to select cohorts of interest, and to put a research proposal to them for feedback under the DPUK research protocol.
+
+Improvements ongoing to develop impacts."
+58bc8f228ea0a1.59274076,Dementia's Platform UK Biostatistics Tool,,Dementia's Platform UK Biostatistics Tool,,"Dementia's Platform UK Biostatistics Tool
+
+Bespoke analysis tool to perform the latest analyses on the largest UK datasets available.
+
+Product still under development / improvement following user feedback."
+65e08e1218dc57.39027365,OpenMM,8.1.1,OpenMM,8.1.1,"openmm/openmm: OpenMM 8.1.1
+
+This is a patch release containing the following changes. #4351: Fixed bug in large blocks optimization with triclinic boxes #4364: Fixed error in barostat
+
+OpenMM is widely used in academia and in the private sector to support preclinical drug discovery research"
+6409f17839efc7.47263880,SUN,,SUN,,"SUN inflation and smoke delivery system
+
+Bespoke software and physical kit to control balloon inflation system and smoke delivery.
+
+Better streamlined approach to running installation"
+5c814dab321d83.37755598,SpinDynamica,,SpinDynamica,,"SpinDynamica
+
+Large set of Mathematica packages for analyzing, simulating, and understanding NMR experiments.
+
+widely used in NMR community"
+56bb85489738d1.87477981,CcpNmr AnalysisAssig,version 3 alpha,CcpNmr AnalysisAssig,version 3 alpha,"CcpNmr AnalysisAssign version 3 alpha release
+
+The CcpNmr Analysis package is a program for interactive analysis, data tracking and management, of marcomolecular NMR data, and for integration with other programs in the field, such as data acquisition amd structure gneration engines,
+
+Seven alpha testers tested the program and produced detailed feedback with likes, dislikes and suggestions for further development."
+67d03c6b7498d6.37859835,CcpNmr AnalysisAssign,releases 3.2.2-11,CcpNmr AnalysisAssign,releases 3.2.2-11,"CcpNmr AnalysisAssign, releases 3.2.2-11
+
+Premier NMR software package with unique capabilities for liquid-state and solid-state NMR data analysis, NMR assignment, and NMR dynamics. New releases for Mac OSX, Linux and Windows.
+
+All CcpNmr packages jointly cited >2400 times. CcpNmr programme suite now used by 23 bioPharma companies."
+67d03d2dc7b422.42127984,CcpNmr AnalysisScreen,3.2.2-11,CcpNmr AnalysisScreen,3.2.2-11,"CcpNmr AnalysisScreen, release 3.2.2-11
+
+Industrial standard NMR software package with unique capabilities for fragment-based drug discovery. New releases for Mac OSX, Linux and Windows.
+
+All CcpNmr packages jointly cited >2400 times. CcpNmr programme suite now used by 23 bioPharma companies."
+60479e5e559e67.99591635,CcpNmr AnalysisAssign,"3.0.0, 3.0.1 and 3.0.2",CcpNmr AnalysisAssign,"3.0.0, 3.0.1 and 3.0.2","CcpNmr AnalysisAssign, releases 3.0.0, 3.0.1 and 3.0.2
+
+Premier software package with unique capabilities for liquid-state and solid-state NMR data analysis.
+
+All CcpNmr packages jointly cited >2200 times. Used by seven industrial subscribers, with four pending"
+5e67d88ae40881.22340151,CcpNmr AnalysisMetabolomics,3.0-beta1,CcpNmr AnalysisMetabolomics,3.0-beta1,"CcpNmr AnalysisMetabolomics, release 3.0-beta1
+
+Premier software package with unique capabilities for NMR-based metabolomics data analysis.
+
+All CcpNmr packages jointly cited >2100 times. Used by four industrial subscribers, with two pending"
+67d03ef4c798a5.03154570,CcpNmr AnalysisMetabolomics,3.2.8-11,CcpNmr AnalysisMetabolomics,3.2.8-11,"CcpNmr AnalysisMetabolomics, release 3.2.8-11
+
+Industrial standard NMR software package with unique capabilities for NMR-based metabolomics. Functional releases for Mac OSX, Linux and Windows.
+
+All CcpNmr packages jointly cited >2400 times. CcpNmr programme suite now used by 21 bioPharma companies."
+67d03e73ce61e2.00609445,CcpNmr AnalysisStructure,3.2.2-11,CcpNmr AnalysisStructure,3.2.2-11,"CcpNmr AnalysisStructure, release 3.2.2-11
+
+Industrial standard NMR software package with unique capabilities for NMR-based structure analysis. New releases for Mac OSX, Linux and Windows.
+
+All CcpNmr packages jointly cited >2400 times. CcpNmr programme suite now used by 21 bioPharma companies."
+60479ed430bff2.12512435,CcpNmr AnalysisScreen,"3.0.0, 3.0.1 and 3.0.2",CcpNmr AnalysisScreen,"3.0.0, 3.0.1 and 3.0.2","CcpNmr AnalysisScreen, releases 3.0.0, 3.0.1 and 3.0.2
+
+Premier biomolecular NMR software package with unique capabilities for NMR-based screening data analysis.
+
+Used by seven industrial subscribers, with four pending."
+58c5671389e469.91698296,CcpNmr AnalysisAssign,version 3 beta1,CcpNmr AnalysisAssign,version 3 beta1,"CcpNmr AnalysisAssign version 3 beta1 release
+
+We released CcpNmr AnalysisAssign version-3, the latest software release from the Collaborative Computational Project for NMR, for all aspects of NMR data analysis, including liquid- and solid-state NMR data. We include workflow for backbone assignment as an example of the flexibility and simplicity of implementing workflows, as well as the toolkit used to create the necessary graphics for this workflow. The package can be downloaded from and is freely available to all non-profit organisations.
+
+This software has been designed to be simple, functional and flexible, and aims to ensure that routine tasks can be performed in a straightforward manner. We have designed the software according to modern software engineering principles and leveraged the capabilities of modern graphics libraries to simplify a variety of data analysis tasks."
+60479f995240c8.28977053,CcpNmr Analysis,2.5.0,CcpNmr Analysis,2.5.0,"CcpNmr Analysis version 2.5.0
+
+Legacy programme; new windows version released.
+
+Used in >300 laboratories worldwide"

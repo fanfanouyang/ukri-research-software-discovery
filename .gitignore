@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+
+# Generated candidate and evaluation artifacts. The published metric summary is
+# retained; all detailed outputs can be regenerated from the sample data.
+results/candidates/
+results/*_evaluation.csv
+results/*_evaluation_misses.csv
+results/*_evaluation_summary.txt
